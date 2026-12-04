@@ -17,12 +17,12 @@ nomes = {}
 for b in blocos:
     u = re.search(r'url\((https://[^)]+)\)', b).group(1)
     if u in nomes: continue
-    fam = 'instrument' if 'Instrument' in b else 'manrope'
+    fam = 'bricolage' if 'Bricolage' in b else 'jakarta'
     est = 'italic' if 'italic' in b else 'normal'
     nomes[u] = f'{fam}-{est}-{len(nomes)}.woff2'
     open(O + '/assets/fonts/' + nomes[u], 'wb').write(get(u))
 fontes = '\n'.join(re.sub(r'url\((https://[^)]+)\)', lambda m: 'url(assets/fonts/' + nomes[m.group(1)] + ')', b) for b in blocos)
-pre = ''.join(f'<link rel="preload" href="assets/fonts/{n}" as="font" type="font/woff2" crossorigin>\n' for u, n in nomes.items() if 'instrument-normal' in n)
+pre = ''.join(f'<link rel="preload" href="assets/fonts/{n}" as="font" type="font/woff2" crossorigin>\n' for u, n in nomes.items() if 'bricolage' in n)
 s = re.sub(r'<link rel="preconnect"[^>]*>\n?', '', src)
 s = re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]*>', lambda m: pre + '<style>' + fontes + '</style>', s)
 open(O + '/index.html', 'w').write(s)

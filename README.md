@@ -5,10 +5,11 @@ Site dos apartamentos Lua, Sol e Kitnet em Imbé (RS). As reservas vão direto p
 **Endereço depois de publicado:** https://vinisvinig.github.io/sol-e-lua-imbe/
 
 ## O que tem
-- Abertura: o mar de Imbé do meio-dia até a noite conforme a pessoa rola, com botos saltando, pescadores com tarrafa na beira, brilho no canto superior direito (sem disco de sol), lua e estrelas piscando.
-- A casa (mosaico + galeria com 15 fotos dos anúncios), os 3 apartamentos com nota e link de cada anúncio.
-- "O que fazer em Imbé": 6 historinhas em rolagem horizontal (pesca com botos, os botos, praia, rio, foz, Tramandaí).
-- Localização: mapa ilustrado e animado (mar, Barra, ponte, lagoa, Porto Alegre).
+- Abertura: o mar de Imbé do meio-dia até a noite lilás conforme a pessoa rola, com botos saltando, brilho no canto superior direito (sem disco de sol), lua e estrelas piscando.
+- Visual: Bricolage Grotesque + Plus Jakarta Sans, logo própria (sol nascendo do mar com lua), paleta branco, azul-noite, mar e coral.
+- A casa (mosaico + galeria com 15 fotos dos anúncios), as 3 acomodações com nota e botão do Airbnb de cada anúncio.
+- "O que fazer em Imbé": 6 historinhas em rolagem horizontal (botos da Barra, praia, rio dos pescadores, Braço Morto, foz, vizinho de Tramandaí).
+- Localização: mapa ilustrado e animado + lista com distâncias reais (Google Maps) que, ao tocar, mostra o lugar num mapa do Google embutido e muda o botão para "Como chegar".
 - Avaliações (dados reais do Airbnb), dúvidas e combinados da casa, reserva final.
 - SEO local: title/description com Imbé, Barra, praia, piscina; schema.org LodgingBusiness + FAQPage; sitemap.xml, robots.txt, imagem de compartilhamento (og.jpg).
 - Botão de música opcional (só toca se a pessoa apertar). Aparece sozinho quando existir `assets/musica.mp3`.
