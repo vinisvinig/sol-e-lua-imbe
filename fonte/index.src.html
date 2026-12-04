@@ -151,7 +151,7 @@ section{padding:clamp(96px,11vw,168px) clamp(20px,4vw,48px);position:relative}
 .wrap{max-width:1320px;margin:0 auto}
 .kick{display:inline-flex;align-items:center;gap:10px;font:800 13px/1 var(--txt);letter-spacing:.18em;text-transform:uppercase;color:var(--mar2);margin-bottom:20px}
 .kick:before{display:none;content:"";width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 50% 120%,var(--coral) 0 45%,transparent 46%),radial-gradient(circle,var(--lua) 0 30%,transparent 31%)}
-h2.t{font:700 clamp(36px,4.6vw,66px)/1.06 var(--disp);letter-spacing:-.018em;max-width:20ch}
+h2.t{font:800 clamp(34px,4.6vw,68px)/.98 var(--disp);letter-spacing:-.035em;text-transform:uppercase;max-width:18ch}
 h2.t em{font-style:normal;color:var(--coral-g)}
 .topo{display:grid;grid-template-columns:1fr;gap:18px;align-items:start;margin-bottom:clamp(40px,5vw,64px)}
 .topo>p{max-width:62ch;font-size:18px;color:var(--cinza)}
@@ -205,7 +205,7 @@ h2.t em{font-style:normal;color:var(--coral-g)}
 .passeios .cab>*{min-width:0}
 .passeios .kick{color:#9A4A00}.passeios .kick:before{background:radial-gradient(circle,#FFF3B0 0 40%,var(--sol) 41% 60%,transparent 61%)}
 .passeios h2.t em{color:var(--coral-g)}
-.passeios .cab p{max-width:400px;font-size:16.5px;font-weight:600;line-height:1.6;color:#4A3B22}
+.passeios .cab p{margin-top:18px;max-width:62ch;font-size:16.5px;font-weight:600;line-height:1.6;color:#4A3B22}
 .setas{display:flex;gap:10px;flex:none}
 .setas button{width:54px;height:54px;border-radius:50%;background:#fff;color:var(--tinta);font-size:20px;font-weight:800;display:grid;place-items:center;box-shadow:0 10px 24px -12px rgba(120,70,0,.45),0 0 0 1px rgba(11,26,51,.08);transition:transform .2s,opacity .2s}
 .setas button:hover{transform:translateY(-2px)}.setas button:disabled{opacity:.45;cursor:default;transform:none}
@@ -293,8 +293,8 @@ h2.t em{font-style:normal;color:var(--coral-g)}
 details{border-bottom:1.5px solid var(--linha)}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:18.5px;font-weight:700}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--nevoa);color:var(--mar);font:600 22px/1 var(--txt);transition:transform .3s,background .3s}
-details[open] summary:after{transform:rotate(45deg);background:var(--mar);color:#fff}
+summary:after{content:"";flex:none;width:36px;height:36px;border-radius:50%;background:var(--nevoa) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' stroke='%230A5E9C' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat;transition:transform .3s,background-color .3s}
+details[open] summary:after{transform:rotate(45deg);background:var(--mar2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat}
 details p{padding:0 0 22px;color:var(--cinza);max-width:62ch}
 .regras{background:var(--tinta);color:#fff;border-radius:26px;padding:28px;margin-top:30px}
 .regras h3{font:800 26px/1.1 var(--disp);letter-spacing:-.02em;margin-bottom:16px}
@@ -326,7 +326,7 @@ details p{padding:0 0 22px;color:var(--cinza);max-width:62ch}
 .contato .btn{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);box-shadow:none}
 .contato .btn:hover{background:rgba(255,255,255,.1)}
 
-footer{background:linear-gradient(#F8DB9A,#F3C979);color:var(--tinta);padding:0 clamp(18px,3vw,40px) 30px;position:relative;overflow:hidden}
+footer{background:linear-gradient(#FFEDB0,#FFE08C);color:var(--tinta);padding:0 clamp(18px,3vw,40px) 30px;position:relative;overflow:hidden}
 footer .enfeite{position:absolute;right:clamp(20px,8vw,140px);top:-6px;width:clamp(150px,14vw,200px);pointer-events:none}
 footer{padding-top:clamp(130px,12vw,150px)}
 .rod{max-width:1320px;margin:0 auto;padding-top:40px;position:relative;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;font-size:15px}
@@ -338,7 +338,7 @@ footer{padding-top:clamp(130px,12vw,150px)}
 .rod p+p{margin-top:10px}
 .rod a{display:inline-block;padding:8px 0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(11,26,51,.35);font-weight:700}
 .rod ul{list-style:none;display:grid;gap:8px}
-.cred{max-width:1320px;margin:48px auto 0;font-size:13px;line-height:1.65;color:#5A4A2E;position:relative}
+.cred{max-width:1320px;margin:48px auto 0;font-size:13px;line-height:1.65;color:#4A3B1E;position:relative}
 .cred a{text-decoration:underline}
 
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
@@ -396,7 +396,7 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
   .aptos .apto:last-child{grid-column:auto;flex-direction:column}
   .aptos .apto:last-child figure{aspect-ratio:4/3.5}
   .card{flex-basis:86vw;height:600px;border-radius:22px;grid-template-rows:40% 1fr}
-  .passeios .cab{flex-direction:column;align-items:flex-start;gap:14px}.passeios .cab p{display:none}
+  .passeios .cab{flex-direction:column;align-items:flex-start;gap:14px}.passeios .cab p{font-size:15.5px}
   .setas{display:none}
   .card .txt{padding:18px}
   .card .txt p{font-size:14.5px;line-height:1.55}
@@ -539,7 +539,7 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
 </section>
 
 <section class="passeios" id="imbe" aria-label="O que fazer em Imbé">
-  <div class="cab rv"><div><div class="kick">O que fazer em Imbé</div><h2 class="t">Histórias <em>daqui de perto.</em></h2></div><p>Arrasta pro lado. Imbé é cidade de praia, com um rio que encontra o mar, ciclovia na orla e vizinhos que pescam junto com os golfinhos.</p><div class="setas"><button id="tAnt" aria-label="Anterior"><i class="g g-esq" aria-hidden="true"></i></button><button id="tProx" aria-label="Próxima"><i class="g g-dir" aria-hidden="true"></i></button></div></div>
+  <div class="cab rv"><div><div class="kick">O que fazer em Imbé</div><h2 class="t">Histórias <em>daqui de perto.</em></h2><p>Imbé é cidade de praia, com um rio que encontra o mar, ciclovia na orla e vizinhos que pescam junto com os golfinhos.</p></div><div class="setas"><button id="tAnt" aria-label="Anterior"><i class="g g-esq" aria-hidden="true"></i></button><button id="tProx" aria-label="Próxima"><i class="g g-dir" aria-hidden="true"></i></button></div></div>
   <div class="trilho" id="trilho" tabindex="0" aria-label="Histórias, role para o lado">
     <article class="card"><figure><img style="object-position:40% 50%" src="assets/boto-salto.webp" alt="Boto saltando no mar, com a água espirrando" loading="lazy" draggable="false"><span class="n">01 <i class="pt" aria-hidden="true"></i> OS BOTOS</span></figure><div class="txt"><h3>Os botos <em>da Barra</em></h3><p>Na Barra do rio Tramandaí moram os botos-de-Lahille, golfinhos que pescam junto com os pescadores. O boto encurrala o cardume de tainha contra a margem e dá o sinal com a cabeça: é a hora da tarrafa. Essa parceria passa de pai pra filho há mais de três gerações e é patrimônio cultural do Brasil, reconhecido pelo Iphan.</p><div class="dica"><b>Dica:</b> os pescadores conhecem cada boto pelo nome. Geraldona, Catatau, Bagrinho... Olha de longe e sem jogar comida.</div></div></article>
     <article class="card"><figure><svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração: guarda-sol, bola, boia e chinelos na praia ensolarada">
@@ -657,7 +657,8 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
           <path id="rioP" d="M120 480 C220 450 300 530 400 510 C480 494 520 530 590 556" fill="none" stroke="url(#gRio)" stroke-width="40" stroke-linecap="round"/>
           <path d="M120 480 C220 450 300 530 400 510 C480 494 520 530 590 556" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5" class="onda"/>
           <path d="M640 -10 C625 120 615 260 610 380 C606 470 600 560 592 650 L810 650 L810 -10Z" fill="url(#gOc)"/>
-          <path d="M640 -10 C625 120 615 260 610 380 C606 470 600 560 592 650" fill="none" stroke="#FBF6EC" stroke-width="26"/>
+          <path d="M616 -10 C601 120 591 260 586 380 C582 470 576 560 568 650" fill="none" stroke="#F7DB8C" stroke-width="58"/><path d="M616 -10 C601 120 591 260 586 380 C582 470 576 560 568 650" fill="none" stroke="#E3B85E" stroke-width="44" stroke-dasharray="1.5 11" stroke-linecap="round" opacity=".7"/><path d="M640 -10 C625 120 615 260 610 380 C606 470 600 560 592 650" fill="none" stroke="#fff" stroke-width="7" opacity=".95"/>
+          <g aria-hidden="true"><g transform="translate(612 70)"><path d="M-6 0 L-4 -12 M6 0 L4 -12" stroke="#fff" stroke-width="2.2"/><rect x="-8" y="-24" width="16" height="12" rx="1.5" fill="#E2231A"/><rect x="-8" y="-17" width="16" height="2.5" fill="#fff"/><path d="M-10 -24 H10 L6 -29 H-6Z" fill="#fff"/><path d="M6 -29 V-38" stroke="#fff" stroke-width="1.4"/><path d="M6 -38 h7 l-2 3 2 3 h-7z" fill="#E2231A"/></g><g transform="translate(600 205)"><path d="M-6 0 L-4 -12 M6 0 L4 -12" stroke="#fff" stroke-width="2.2"/><rect x="-8" y="-24" width="16" height="12" rx="1.5" fill="#E2231A"/><rect x="-8" y="-17" width="16" height="2.5" fill="#fff"/><path d="M-10 -24 H10 L6 -29 H-6Z" fill="#fff"/><path d="M6 -29 V-38" stroke="#fff" stroke-width="1.4"/><path d="M6 -38 h7 l-2 3 2 3 h-7z" fill="#E2231A"/></g><g transform="translate(592 300)"><path d="M-6 0 L-4 -12 M6 0 L4 -12" stroke="#fff" stroke-width="2.2"/><rect x="-8" y="-24" width="16" height="12" rx="1.5" fill="#E2231A"/><rect x="-8" y="-17" width="16" height="2.5" fill="#fff"/><path d="M-10 -24 H10 L6 -29 H-6Z" fill="#fff"/><path d="M6 -29 V-38" stroke="#fff" stroke-width="1.4"/><path d="M6 -38 h7 l-2 3 2 3 h-7z" fill="#E2231A"/></g><g transform="translate(584 445)"><path d="M-6 0 L-4 -12 M6 0 L4 -12" stroke="#fff" stroke-width="2.2"/><rect x="-8" y="-24" width="16" height="12" rx="1.5" fill="#E2231A"/><rect x="-8" y="-17" width="16" height="2.5" fill="#fff"/><path d="M-10 -24 H10 L6 -29 H-6Z" fill="#fff"/><path d="M6 -29 V-38" stroke="#fff" stroke-width="1.4"/><path d="M6 -38 h7 l-2 3 2 3 h-7z" fill="#E2231A"/></g></g>
           <g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55">
             <path class="onda" d="M660 0 C650 150 645 300 640 640"/><path class="onda" d="M700 0 C690 160 688 320 684 640" style="animation-duration:8s"/><path class="onda" d="M745 0 C738 170 735 330 732 640" style="animation-duration:10s"/>
           </g>
@@ -722,13 +723,14 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
       <div class="regras"><h3>Combinados da casa</h3><ul><li>Check-in a partir das 14h, check-out até as 11h</li><li>Sem som alto: Imbé tem lei do silêncio</li><li>Sem animais e sem visitas, só hóspedes da reserva</li><li>Tomadas em 110V</li><li>Toalhas de banho e cadeiras de praia não são fornecidas</li></ul></div>
     </div>
     <div class="rv">
-      <details open><summary>Quanto fica do mar?</summary><p>Uns 4 minutos a pé até a praia de Imbé. A Barra do rio Tramandaí, com os molhes, os bares e a pesca com os botos, fica a uns 700 m, cerca de 10 minutos caminhando.</p></details>
+      <details><summary>Quanto fica do mar?</summary><p>Uns 4 minutos a pé até a praia de Imbé. A Barra do rio Tramandaí, com os molhes, os bares e a pesca com os botos, fica a uns 700 m, cerca de 10 minutos caminhando.</p></details>
       <details><summary>Como faço a reserva?</summary><p>Pelo Airbnb. Cada acomodação (Apartamento Lua, Apartamento Sol e Kitnet) tem o seu anúncio, com calendário, preço e pagamento por lá. Se vierem dois grupos juntos, dá pra reservar mais de uma.</p></details>
       <details><summary>Quantas pessoas cabem?</summary><p>Lua e Sol recebem até 5 pessoas cada: cama de casal, cama de solteiro e sofá-cama. A Kitnet recebe até 3. O preço no Airbnb é calculado pelo número de hóspedes.</p></details>
       <details><summary>Tem estacionamento?</summary><p>Sim. O terreno é grande e os carros ficam dentro do pátio, sem custo.</p></details>
       <details><summary>A piscina e a churrasqueira são privativas?</summary><p>Não. São compartilhadas entre os hóspedes das três acomodações.</p></details>
       <details><summary>Preciso levar roupa de cama e toalha?</summary><p>Toalhas de banho, sim: a casa não fornece. Sobre roupa de cama, confirme com a gente pela conversa do Airbnb antes da viagem.</p></details>
       <details><summary>Como falo com vocês?</summary><p>Pela mensagem do próprio anúncio no Airbnb. Respondemos em poucas horas.</p></details>
+      <details><summary>Tem máquina de lavar?</summary><p>Tem, sim. A máquina de lavar roupa está listada no anúncio do Airbnb.</p></details>
       <details><summary>Aceita pet?</summary><p>Não. Também não são permitidas visitas, só os hóspedes cadastrados na reserva.</p></details>
     </div>
   </div>
@@ -747,12 +749,12 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
     </div>
     <div class="contato"><span>Dúvida sobre datas?</span><a class="btn" href="https://www.airbnb.com.br/rooms/1012271572471758788" target="_blank" rel="noopener"><svg class="ab" aria-hidden="true"><use href="#ab"/></svg>Fale com a gente pelo Airbnb <span class="seta ext"><i class="g g-ext" aria-hidden="true"></i></span></a></div>
   </div>
-  <div class="mar-fim" aria-hidden="true"><svg viewBox="0 0 1440 170" preserveAspectRatio="none"><path d="M0 40 Q180 20 360 40 T720 40 T1080 40 T1440 40 V170 H0Z" fill="#1592DA"/><path d="M0 70 Q180 50 360 70 T720 70 T1080 70 T1440 70 V170 H0Z" fill="#0B78C2"/><path d="M0 118 Q120 98 240 116 T480 112 T720 118 T960 110 T1200 118 T1440 112 V170 H0Z" fill="#fff"/><path d="M0 130 Q120 112 240 128 T480 124 T720 130 T960 122 T1200 130 T1440 124 V170 H0Z" fill="#F8DB9A"/></svg></div>
+  <div class="mar-fim" aria-hidden="true"><svg viewBox="0 0 1440 170" preserveAspectRatio="none"><path d="M0 40 Q180 20 360 40 T720 40 T1080 40 T1440 40 V170 H0Z" fill="#1592DA"/><path d="M0 70 Q180 50 360 70 T720 70 T1080 70 T1440 70 V170 H0Z" fill="#0B78C2"/><path d="M0 118 Q120 98 240 116 T480 112 T720 118 T960 110 T1200 118 T1440 112 V170 H0Z" fill="#fff"/><path d="M0 130 Q120 112 240 128 T480 124 T720 130 T960 122 T1200 130 T1440 124 V170 H0Z" fill="#FFEDB0"/></svg></div>
 </section>
 </main>
 
 <footer>
-  <svg class="enfeite" viewBox="0 0 260 200" aria-hidden="true"><line x1="120" y1="40" x2="100" y2="190" stroke="#7A4A2A" stroke-width="6" stroke-linecap="round"/><path d="M30 70 Q120 -10 210 70Z" fill="#FF6A3D"/><path d="M120 20 L70 72 L96 72Z M120 20 L146 72 L172 72Z" fill="#fff"/><path d="M30 70 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0" fill="#FF6A3D"/><g transform="translate(200 168)"><circle r="22" fill="#fff"/><path d="M0-22A22 22 0 0 1 19 11L0 0Z" fill="#FF4F5E"/><path d="M19 11A22 22 0 0 1-19 11L0 0Z" fill="#1592DA"/><path d="M-19 11A22 22 0 0 1 0-22L0 0Z" fill="#FFC21A"/><circle r="5" fill="#fff"/></g><g transform="translate(50 186)"><path d="M-18 -34 H18 L14 0 H-14Z" fill="#1F8BE0"/><rect x="-17" y="-25" width="34" height="5" fill="#FFD21F"/><ellipse cy="-34" rx="18" ry="4.5" fill="#0B4F9C"/><path d="M-17 -32 Q-2 -58 17 -32" fill="none" stroke="#FFD21F" stroke-width="2.4"/></g><g transform="translate(152 188)"><path d="M-5 0 L-17 -10 Q-16 -26 0 -28 Q16 -26 17 -10 L5 0Z" fill="#FFC4A8"/><path d="M0 -2 L-12 -22 M0 -2 L-4 -26 M0 -2 L4 -26 M0 -2 L12 -22" stroke="#E9876C" stroke-width="1.4"/></g></svg>
+  <svg class="enfeite" viewBox="0 0 260 200" aria-hidden="true"><line x1="120" y1="40" x2="100" y2="190" stroke="#7A4A2A" stroke-width="6" stroke-linecap="round"/><path d="M30 70 Q120 -10 210 70Z" fill="#FF6A3D"/><path d="M120 20 L70 72 L96 72Z M120 20 L146 72 L172 72Z" fill="#fff"/><path d="M30 70 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0" fill="#FF6A3D"/><g transform="translate(200 168)"><circle r="22" fill="#fff"/><path d="M0-22A22 22 0 0 1 19 11L0 0Z" fill="#FF4F5E"/><path d="M19 11A22 22 0 0 1-19 11L0 0Z" fill="#1592DA"/><path d="M-19 11A22 22 0 0 1 0-22L0 0Z" fill="#FFC21A"/><circle r="5" fill="#fff"/></g><g transform="translate(50 186)"><path d="M-18 -34 H18 L14 0 H-14Z" fill="#1F8BE0"/><rect x="-17" y="-25" width="34" height="5" fill="#FFD21F"/><ellipse cy="-34" rx="18" ry="4.5" fill="#0B4F9C"/><path d="M-17 -32 Q-2 -58 17 -32" fill="none" stroke="#FFD21F" stroke-width="2.4"/></g><g transform="translate(152 188)"><path d="M-5 0 L-17 -10 Q-16 -26 0 -28 Q16 -26 17 -10 L5 0Z" fill="#FFFFFF" stroke="#D8CFC0" stroke-width="1.2"/><path d="M0 -2 L-12 -22 M0 -2 L-4 -26 M0 -2 L4 -26 M0 -2 L12 -22" stroke="#C9BFAF" stroke-width="1.4"/></g></svg>
   <div class="rod">
     <div><a class="marca" href="#" aria-label="Sol & Lua Imbé, voltar ao início"><img src="assets/logo/rodape-fundo-claro.svg" alt="" height="78"></a><p>Apartamentos de temporada em Imbé, Litoral Norte do Rio Grande do Sul. A 4 minutos a pé do mar e pertinho da Barra do rio Tramandaí.</p></div>
     <div><h4>Reservas no Airbnb</h4><ul><li><a href="https://www.airbnb.com.br/rooms/1012271572471758788" target="_blank" rel="noopener">Apartamento Lua</a></li><li><a href="https://www.airbnb.com.br/rooms/829573814800444361" target="_blank" rel="noopener">Apartamento Sol</a></li><li><a href="https://www.airbnb.com.br/rooms/1012276714379816410" target="_blank" rel="noopener">Kitnet</a></li></ul></div>
@@ -952,19 +954,32 @@ function balde3d(c,x,base,u){
   c.fillStyle='#F4D58C';c.beginPath();c.ellipse(0,-34,16,3.4,0,0,7);c.fill();
   c.strokeStyle='#FFD21F';c.lineWidth=2.4;c.beginPath();c.moveTo(-19,-32);c.quadraticCurveTo(-4,-62,19,-32);c.stroke();
   c.fillStyle='rgba(255,255,255,.45)';c.fillRect(-13,-30,4,26);
-  // pazinha
-  c.save();c.translate(26,-4);c.rotate(.5);c.fillStyle='#FF5A36';c.fillRect(-2,-30,4,22);c.beginPath();c.ellipse(0,-6,7,9,0,0,7);c.fill();c.restore();
   c.restore();
 }
 function concha3d(c,x,base,u){
   const s=u*1.1;sombraSol(c,x+3*s,base+2,20*s,5*s,.3);
   c.save();c.translate(x,base);c.scale(s,s);
-  const g=c.createRadialGradient(-4,-14,2,0,-6,22);g.addColorStop(0,'#FFF4EC');g.addColorStop(.6,'#FFC4A8');g.addColorStop(1,'#F08A6E');
+  const g=c.createRadialGradient(-4,-14,2,0,-6,22);g.addColorStop(0,'#FFFFFF');g.addColorStop(.6,'#F7F3EC');g.addColorStop(1,'#DCD3C4');
   c.fillStyle=g;c.beginPath();c.moveTo(-5,0);
   for(let k=0;k<=8;k++){const a=Math.PI+k/8*Math.PI;const r=k%2?18:20;c.lineTo(Math.cos(a)*r,-4+Math.sin(a)*r*.95)}
   c.lineTo(5,0);c.closePath();c.fill();
-  c.strokeStyle='rgba(200,90,70,.55)';c.lineWidth=1.2;for(let k=1;k<8;k++){const a=Math.PI+k/8*Math.PI;c.beginPath();c.moveTo(0,-1);c.lineTo(Math.cos(a)*18,-4+Math.sin(a)*17);c.stroke()}
-  c.fillStyle='#E9876C';c.beginPath();c.moveTo(-6,0);c.lineTo(6,0);c.lineTo(4,-5);c.lineTo(-4,-5);c.closePath();c.fill();
+  c.strokeStyle='rgba(150,130,110,.5)';c.lineWidth=1.2;for(let k=1;k<8;k++){const a=Math.PI+k/8*Math.PI;c.beginPath();c.moveTo(0,-1);c.lineTo(Math.cos(a)*18,-4+Math.sin(a)*17);c.stroke()}
+  c.fillStyle='#E4DACB';c.beginPath();c.moveTo(-6,0);c.lineTo(6,0);c.lineTo(4,-5);c.lineTo(-4,-5);c.closePath();c.fill();
+  c.restore();
+}
+
+function cooler3d(c,x,base,u){
+  const s=u*1.25;sombraSol(c,x+10*s,base+2,40*s,8*s,.4);
+  c.save();c.translate(x,base);c.scale(s,s);
+  // garrafas aparecendo
+  for(const [bx,h] of [[-8,30],[2,34],[11,28]]){c.fillStyle='#6B3A12';c.fillRect(bx-3,-34-h+14,6,h);c.fillStyle='#F2C230';c.fillRect(bx-3.4,-34-h+12,6.8,5)}
+  // caixa
+  const g=c.createLinearGradient(-26,0,26,0);g.addColorStop(0,'#D8201C');g.addColorStop(.5,'#FF4A3A');g.addColorStop(1,'#A8140E');
+  c.fillStyle=g;c.beginPath();c.roundRect?c.roundRect(-26,-34,52,34,4):c.rect(-26,-34,52,34);c.fill();
+  c.fillStyle='#FFFFFF';c.fillRect(-27,-38,54,7);c.fillStyle='rgba(0,0,0,.12)';c.fillRect(-27,-31,54,2);
+  c.fillStyle='#fff';c.fillRect(-26,-14,52,4);
+  c.fillStyle='rgba(255,255,255,.35)';c.fillRect(-21,-28,4,24);
+  c.strokeStyle='#E8ECF2';c.lineWidth=2.4;c.beginPath();c.moveTo(-20,-38);c.lineTo(-20,-44);c.lineTo(20,-44);c.lineTo(20,-38);c.stroke();
   c.restore();
 }
 function desenhaPraia(t,M,borda,hy,sy,noite,s){
@@ -975,9 +990,10 @@ function desenhaPraia(t,M,borda,hy,sy,noite,s){
     {const p=.72,y=hy+(sy-hy)*Math.pow(p,1.75)+Math.sin(t*1.6)*3;boia3d(c,W*(mob?.8:.7)+Math.sin(t*.4)*8,y,32*u,t)}
     const hs=H*(mob?.22:.3);
     cadeira3d(c,W*(mob?.5:.245),areia(.66),(mob?.7:1.05)*hs/198);
+    cooler3d(c,W*(mob?.07:.06),areia(.7),u);
     guardasol3d(c,W*(mob?.22:.15),areia(.6),hs,u);
-    balde3d(c,W*(mob?.64:.57),areia(.74),u);concha3d(c,W*(mob?.9:.68),areia(.82),u);
-    {const chao=areia(.5),b=Math.abs(Math.sin(t*2.2)),r=24*u,x=W*(mob?.82:.42)+Math.sin(t*.5)*W*.02,y=chao-r-b*30*u;
+    balde3d(c,W*(mob?.69:.57),areia(.74),u);concha3d(c,W*(mob?.93:.68),areia(.82),u);
+    {const chao=areia(.5),b=Math.abs(Math.sin(t*2.2)),r=24*u,x=W*(mob?.84:.42)+Math.sin(t*.5)*W*.02,y=chao-r-b*30*u;
      sombraSol(c,x,chao,r*(1.1-b*.35),r*.24,.35*(1-b*.4));bola3d(c,x,y,r,t)}
   }
   if(gv>0){c.globalAlpha=gv;guarita3d(c,W*(mob?.24:.16),areia(.72),H*(mob?.2:.26),t,noite)}
