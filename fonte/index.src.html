@@ -19,14 +19,16 @@
 <meta property="og:image" content="https://vinisvinig.github.io/sol-e-lua-imbe/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='23' fill='%230B1A33'/%3E%3Cpath d='M18 30a10 10 0 0 1 20 0z' fill='%23FF8A3D'/%3E%3Cpath d='M1 30h46v8a23 23 0 0 1-46 0z' fill='%230B78C2'/%3E%3Ccircle cx='12' cy='15' r='5' fill='%23FFE7A8'/%3E%3Ccircle cx='14.6' cy='13.3' r='4.2' fill='%230B1A33'/%3E%3C/svg%3E">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"LodgingBusiness","@id":"https://vinisvinig.github.io/sol-e-lua-imbe/#pousada","name":"Sol & Lua Imbé","alternateName":["Apartamentos Sol e Lua Imbé","Pousada Sol e Lua Imbé"],
 "description":"Três acomodações independentes (Apartamento Lua, Apartamento Sol e Kitnet) com piscina, churrasqueira e pátio com estacionamento em Imbé, Litoral Norte do Rio Grande do Sul, a 4 minutos a pé do mar e a cerca de 700 m da Barra do rio Tramandaí.",
-"url":"https://vinisvinig.github.io/sol-e-lua-imbe/","image":["https://vinisvinig.github.io/sol-e-lua-imbe/og.jpg","https://vinisvinig.github.io/sol-e-lua-imbe/assets/piscina-flores.webp","https://vinisvinig.github.io/sol-e-lua-imbe/assets/fachada.webp"],
+"url":"https://vinisvinig.github.io/sol-e-lua-imbe/","logo":"https://vinisvinig.github.io/sol-e-lua-imbe/assets/logo/icone-512.png","image":["https://vinisvinig.github.io/sol-e-lua-imbe/og.jpg","https://vinisvinig.github.io/sol-e-lua-imbe/assets/piscina-flores.webp","https://vinisvinig.github.io/sol-e-lua-imbe/assets/fachada.webp"],
 "address":{"@type":"PostalAddress","addressLocality":"Imbé","addressRegion":"RS","addressCountry":"BR"},
 "geo":{"@type":"GeoCoordinates","latitude":-29.9742,"longitude":-50.1255},
 "areaServed":["Imbé","Tramandaí","Litoral Norte gaúcho"],
@@ -68,6 +70,9 @@ nav{background:linear-gradient(rgba(5,30,80,.32),rgba(5,30,80,0));position:fixed
 nav.vidro{background:rgba(11,26,51,.38);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 nav.solida{background:rgba(11,26,51,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(0,0,0,.5)}
 .marca{display:flex;align-items:center;gap:11px;white-space:nowrap}
+.marca img{display:block;height:52px;width:auto}
+nav .marca .lg-claro{display:none}body.menu-on nav .marca .lg-azul{display:none}body.menu-on nav .marca .lg-claro{display:block}
+.rod .marca img{height:78px}
 .marca svg{width:42px;height:42px;flex:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.18))}
 .marca .nome{display:flex;flex-direction:column;gap:3px;line-height:1}
 .marca b{font:800 23px/1 var(--disp);letter-spacing:-.025em}
@@ -376,7 +381,7 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
 @media (max-width:720px){
   body{font-size:16px}
   nav{padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
-  .marca svg{width:38px;height:38px}.marca b{font-size:20px}.marca small{font-size:10px;letter-spacing:.2em}
+  .marca svg{width:38px;height:38px}.marca b{font-size:20px}.marca small{font-size:10px;letter-spacing:.2em}.marca img{height:40px}.rod .marca img{height:64px}
   nav .dir>.btn{padding:10px 14px;font-size:14px}nav .dir>.btn .seta{display:none}
   .hero{height:280vh}
   #titulo{font-size:20.5vw}
@@ -442,7 +447,7 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
 </svg>
 
 <nav id="nav" aria-label="Principal">
-  <a class="marca" href="#" aria-label="Sol & Lua Imbé, início"><svg aria-hidden="true"><use href="#logo"/></svg><span class="nome"><b>Sol <i>&amp;</i> Lua</b><small>IMBÉ <i class="pt" aria-hidden="true"></i> RS</small></span></a>
+  <a class="marca" href="#" aria-label="Sol & Lua Imbé, início"><img class="lg-azul" src="assets/logo/topo-fundo-azul.svg" alt="" width="378" height="100"><img class="lg-claro" src="assets/logo/topo-fundo-claro.svg" alt="" width="378" height="100"></a>
   <div class="lk"><a href="#casa">Fotos</a><a href="#acomodacoes">Acomodações</a><a href="#imbe">O que fazer</a><a href="#localizacao">Localização</a><a href="#duvidas">Dúvidas</a><a href="https://www.airbnb.com.br/rooms/1012271572471758788" target="_blank" rel="noopener">Contato</a></div>
   <div class="dir"><a class="btn" href="#reservar">Reservar <span class="seta"><i class="g g-dir" aria-hidden="true"></i></span></a><button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="gaveta"><span></span><span></span><span></span></button></div>
 </nav>
@@ -747,9 +752,9 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
 </main>
 
 <footer>
-  <svg class="enfeite" viewBox="0 0 260 200" aria-hidden="true"><line x1="120" y1="40" x2="100" y2="190" stroke="#7A4A2A" stroke-width="6" stroke-linecap="round"/><path d="M30 70 Q120 -10 210 70Z" fill="#FF6A3D"/><path d="M120 20 L70 72 L96 72Z M120 20 L146 72 L172 72Z" fill="#fff"/><path d="M30 70 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0" fill="#FF6A3D"/><g transform="translate(200 168)"><circle r="22" fill="#fff"/><path d="M0-22A22 22 0 0 1 19 11L0 0Z" fill="#FF4F5E"/><path d="M19 11A22 22 0 0 1-19 11L0 0Z" fill="#1592DA"/><path d="M-19 11A22 22 0 0 1 0-22L0 0Z" fill="#FFC21A"/><circle r="5" fill="#fff"/></g><g transform="translate(40 178) rotate(-14)"><rect x="-10" y="-22" width="20" height="44" rx="10" fill="#FFC21A"/><path d="M0-14 L-8 3 M0-14 L8 3" stroke="#0B78C2" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(66 182) rotate(10)"><rect x="-10" y="-22" width="20" height="44" rx="10" fill="#FFC21A"/><path d="M0-14 L-8 3 M0-14 L8 3" stroke="#0B78C2" stroke-width="4" stroke-linecap="round"/></g></svg>
+  <svg class="enfeite" viewBox="0 0 260 200" aria-hidden="true"><line x1="120" y1="40" x2="100" y2="190" stroke="#7A4A2A" stroke-width="6" stroke-linecap="round"/><path d="M30 70 Q120 -10 210 70Z" fill="#FF6A3D"/><path d="M120 20 L70 72 L96 72Z M120 20 L146 72 L172 72Z" fill="#fff"/><path d="M30 70 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0 q15 10 30 0" fill="#FF6A3D"/><g transform="translate(200 168)"><circle r="22" fill="#fff"/><path d="M0-22A22 22 0 0 1 19 11L0 0Z" fill="#FF4F5E"/><path d="M19 11A22 22 0 0 1-19 11L0 0Z" fill="#1592DA"/><path d="M-19 11A22 22 0 0 1 0-22L0 0Z" fill="#FFC21A"/><circle r="5" fill="#fff"/></g><g transform="translate(50 186)"><path d="M-18 -34 H18 L14 0 H-14Z" fill="#1F8BE0"/><rect x="-17" y="-25" width="34" height="5" fill="#FFD21F"/><ellipse cy="-34" rx="18" ry="4.5" fill="#0B4F9C"/><path d="M-17 -32 Q-2 -58 17 -32" fill="none" stroke="#FFD21F" stroke-width="2.4"/></g><g transform="translate(152 188)"><path d="M-5 0 L-17 -10 Q-16 -26 0 -28 Q16 -26 17 -10 L5 0Z" fill="#FFC4A8"/><path d="M0 -2 L-12 -22 M0 -2 L-4 -26 M0 -2 L4 -26 M0 -2 L12 -22" stroke="#E9876C" stroke-width="1.4"/></g></svg>
   <div class="rod">
-    <div><a class="marca" href="#"><svg aria-hidden="true"><use href="#logo"/></svg><span class="nome"><b>Sol <i>&amp;</i> Lua</b><small>IMBÉ <i class="pt" aria-hidden="true"></i> RS</small></span></a><p>Apartamentos de temporada em Imbé, Litoral Norte do Rio Grande do Sul. A 4 minutos a pé do mar e pertinho da Barra do rio Tramandaí.</p></div>
+    <div><a class="marca" href="#" aria-label="Sol & Lua Imbé, voltar ao início"><img src="assets/logo/rodape-fundo-claro.svg" alt="" height="78"></a><p>Apartamentos de temporada em Imbé, Litoral Norte do Rio Grande do Sul. A 4 minutos a pé do mar e pertinho da Barra do rio Tramandaí.</p></div>
     <div><h4>Reservas no Airbnb</h4><ul><li><a href="https://www.airbnb.com.br/rooms/1012271572471758788" target="_blank" rel="noopener">Apartamento Lua</a></li><li><a href="https://www.airbnb.com.br/rooms/829573814800444361" target="_blank" rel="noopener">Apartamento Sol</a></li><li><a href="https://www.airbnb.com.br/rooms/1012276714379816410" target="_blank" rel="noopener">Kitnet</a></li></ul></div>
     <div><h4>Contato</h4><p><a href="https://www.airbnb.com.br/rooms/1012271572471758788" target="_blank" rel="noopener">Mensagem pelo Airbnb</a></p><p>Respondemos em poucas horas.</p></div>
     <div><h4>Onde</h4><p>Imbé, RS, Brasil</p><p>Endereço exato enviado pelo Airbnb após a reserva.</p></div>

@@ -30,6 +30,7 @@ usados = set(re.findall(r'assets/([\w-]+\.webp)', s)) | set(re.findall(r"\['([\w
 for f in sorted(usados): shutil.copy(R + '/assets/' + f, O + '/assets/' + f)
 if os.path.exists(R + '/assets/musica.mp3'): shutil.copy(R + '/assets/musica.mp3', O + '/assets/musica.mp3')
 shutil.copy(R + '/og.jpg', O + '/og.jpg')
+shutil.copytree(R + '/assets/logo', O + '/assets/logo')
 open(O + '/.nojekyll', 'w').write('')
 open(O + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n')
 hoje = datetime.date.today().isoformat()
