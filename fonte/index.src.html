@@ -113,8 +113,8 @@ body.menu-on .marca b i{color:#fff}
 body.menu-on nav .dir>.btn{opacity:0;pointer-events:none}
 
 /* HERO */
-.hero{height:320vh;position:relative}
-.palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0A6FE0}
+.hero{height:100vh;height:100svh;position:relative}
+.palco{position:relative;top:0;touch-action:pan-y;height:100vh;height:100svh;overflow:hidden;background:#0A6FE0}
 .palco>*{position:absolute}
 #ceu{inset:0}
 #brilho{right:-30vmax;top:-30vmax;width:90vmax;height:90vmax;border-radius:50%;pointer-events:none;mix-blend-mode:screen;will-change:transform,opacity}
@@ -130,6 +130,25 @@ body.menu-on nav .dir>.btn{opacity:0;pointer-events:none}
 #titulo i{font-style:normal;color:var(--sol-t);padding:0 .02em}
 #mar{inset:0;width:100%;height:100%}
 .fr{left:50%;width:min(92vw,1000px);transform:translateX(-50%);top:17%;text-align:center;color:#fff;opacity:0;pointer-events:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hseta{top:50%;transform:translateY(-50%);z-index:3;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.94);color:var(--tinta);font-size:24px;box-shadow:0 14px 34px -12px rgba(6,32,86,.55);transition:transform .25s,background .2s,opacity .3s;opacity:0}
+.hseta.on{opacity:1}
+.hseta:hover{background:#fff;transform:translateY(-50%) scale(1.08)}.hseta:active{transform:translateY(-50%) scale(.94)}
+.hseta:focus-visible,.hbtn:focus-visible,.pontos button:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.hseta[disabled]{opacity:.35!important;cursor:default;transform:translateY(-50%)}
+#hAnt{left:clamp(14px,3vw,44px)}#hProx{right:clamp(14px,3vw,44px)}
+#hProx.chama{animation:chama 2.4s ease-in-out 3}
+@keyframes chama{0%,60%,100%{transform:translateY(-50%)}75%{transform:translateY(-50%) translateX(8px)}85%{transform:translateY(-50%) translateX(-2px)}}
+.hbtn{left:50%;top:68%;z-index:3;transform:translate(-50%,16px);opacity:0;pointer-events:none;display:inline-flex;align-items:center;gap:12px;background:var(--sol);color:var(--tinta);padding:16px 18px 16px 26px;border-radius:99px;font:800 17px/1 var(--txt);white-space:nowrap;box-shadow:0 18px 40px -14px rgba(120,60,0,.6),0 0 0 6px rgba(255,255,255,.22);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.hbtn.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.hbtn:hover{box-shadow:0 22px 46px -14px rgba(120,60,0,.7),0 0 0 9px rgba(255,255,255,.3)}
+.hbtn .seta{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:#fff;font-size:15px;transition:transform .25s}
+.hbtn:hover .seta{transform:translateY(3px)}
+.pontos{left:50%;bottom:22px;transform:translateX(-50%);z-index:3;display:flex;gap:4px;opacity:0;transition:opacity .6s}
+.pontos.on{opacity:1}
+.pontos button{width:34px;height:34px;display:grid;place-items:center}
+.pontos button i{display:block;width:10px;height:10px;border-radius:99px;background:rgba(255,255,255,.6);box-shadow:0 1px 6px rgba(6,32,86,.4);transition:width .35s cubic-bezier(.3,1.4,.5,1),background .25s}
+.pontos button[aria-current="true"] i{width:28px;background:#fff}
 .fr .tag{display:inline-block;background:var(--sol);color:var(--tinta);font:800 clamp(15px,1.5vw,20px)/1 var(--txt);letter-spacing:.08em;text-transform:uppercase;padding:11px 18px;border-radius:99px;transform:rotate(-3deg);box-shadow:0 10px 24px -8px rgba(120,60,0,.45);margin-bottom:18px}
 .fr h2{font:800 clamp(40px,6.4vw,104px)/.95 var(--disp);letter-spacing:-.04em;text-transform:uppercase;max-width:15ch;margin:0 auto;text-shadow:0 6px 30px rgba(6,32,86,.5),0 2px 4px rgba(6,32,86,.4)}
 .fr h2 em{font-style:normal;color:var(--sol-t)}
@@ -144,9 +163,6 @@ body.menu-on nav .dir>.btn{opacity:0;pointer-events:none}
 .relogio{right:clamp(18px,3vw,40px);bottom:clamp(20px,4vh,40px);color:#fff;font:700 13px/1 var(--txt);letter-spacing:.16em;display:flex;align-items:center;gap:10px;background:rgba(11,26,51,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:11px 14px;border-radius:99px}
 .relogio i{width:8px;height:8px;border-radius:50%;background:var(--lua);box-shadow:0 0 10px var(--lua);animation:pi 1.6s infinite}
 @keyframes pi{50%{opacity:.35}}
-.desce{left:50%;bottom:22px;transform:translateX(-50%);color:#fff;font:700 11px var(--txt);letter-spacing:.2em;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.85}
-.desce span{width:2px;height:34px;background:linear-gradient(#fff,transparent);animation:des 1.8s infinite}
-@keyframes des{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
 /* SEÇÕES */
 section{padding:clamp(96px,11vw,168px) clamp(20px,4vw,48px);position:relative}
@@ -182,6 +198,11 @@ h2.t em{font-style:normal;color:var(--coral-g)}
 .comod-cab{margin-top:clamp(56px,6vw,80px)}.comod-cab h3{font:700 clamp(24px,2.4vw,32px)/1.15 var(--disp);letter-spacing:-.01em}.comod-cab p{color:var(--cinza);margin-top:6px}
 .comod{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin-top:24px}
 .comod li{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:1px solid var(--linha);font-size:15.5px;font-weight:600;min-width:0}
+.reserve{margin-top:32px;display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;background:#FFF1F4;border:1.5px solid #FFD3DD;border-radius:var(--r);padding:22px 24px}
+.reserve .rtx b{display:block;font:800 clamp(22px,2.2vw,28px)/1.1 var(--disp);letter-spacing:-.01em;color:var(--tinta)}
+.reserve .rtx span{display:block;color:var(--cinza);margin-top:6px;font-size:15px}
+.reserve .rbt{display:flex;gap:10px;flex-wrap:wrap}
+.reserve .btn{padding:14px 16px 14px 18px;font-size:16px}
 .comod svg{width:24px;height:24px;flex:none;stroke:var(--mar);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
 /* acomodações */
@@ -385,7 +406,10 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
   nav{padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
   .marca svg{width:38px;height:38px}.marca b{font-size:20px}.marca small{font-size:10px;letter-spacing:.2em}.marca img{height:40px}.rod .marca img{height:64px}
   nav .dir>.btn{padding:10px 14px;font-size:14px}nav .dir>.btn .seta{display:none}
-  .hero{height:280vh}
+  .hseta{top:auto;bottom:12px;transform:none;width:50px;height:50px;font-size:20px}.hseta:hover,.hseta:active,.hseta[disabled]{transform:none}
+  #hProx.chama{animation-name:chamaM}
+  .hbtn{top:70%;bottom:auto;font-size:16px;padding:14px 14px 14px 22px}
+  .pontos{bottom:20px}
   #titulo{font-size:20.5vw}
   .fr{top:15%}.fr h2{font-size:13vw}.fr p{font-size:16px}
   #lua{top:49%;right:12%;width:52px}
@@ -394,6 +418,7 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
   .mosaico button:nth-child(n+4){display:none}
   .mosaico figcaption{font-size:16px}
   .comod{grid-template-columns:1fr 1fr;gap:0 16px}.comod li{font-size:14px;gap:9px}
+  .reserve{padding:20px 16px}.reserve .rbt{width:100%;display:grid;grid-template-columns:1fr;gap:8px}.reserve .btn{width:100%;justify-content:space-between}
   .aptos{grid-template-columns:1fr}
   .aptos .apto:last-child{grid-column:auto;flex-direction:column}
   .aptos .apto:last-child figure{aspect-ratio:4/3.5}
@@ -413,7 +438,7 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
   .gal{padding:60px 10px 80px}.gal .ant,.gal .prox{top:auto;bottom:14px}
 }
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01s!important;transition-duration:.01s!important}}
-@media (max-width:720px){#desce{display:none}}
+@keyframes chamaM{0%,60%,100%{transform:none}75%{transform:translateX(8px)}85%{transform:translateX(-2px)}}
 .g{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.14em;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .g-dir{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E")}.g-esq{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' d='M20 12H5M11 6l-6 6 6 6'/%3E%3C/svg%3E")}.g-ext{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' d='M7 17L17 7M8 7h9v9'/%3E%3C/svg%3E")}.g-bai{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' d='M12 4v15M6 13l6 6 6-6'/%3E%3C/svg%3E")}.g-ok{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' stroke-width='3.2' d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}.g-x{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}.g-est{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z'/%3E%3C/svg%3E")}
 .pt{display:inline-block;width:.3em;height:.3em;border-radius:50%;background:currentColor;vertical-align:.22em;margin:0 .45em;opacity:.7}
@@ -463,7 +488,7 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
 </div>
 
 <header class="hero" id="hero">
-  <div class="palco" id="palco">
+  <div class="palco" id="palco" role="region" aria-roledescription="carrossel" aria-label="Sol &amp; Lua em três quadros">
     <div id="ceu"></div>
     <div id="brilho"><b></b><i></i></div>
     <canvas id="estrelas" aria-hidden="true"></canvas>
@@ -473,7 +498,11 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
     <canvas id="mar" aria-hidden="true"></canvas>
     <div class="fr" id="fr1"><span class="tag">4 min a pé</span><h2>Do portão <em>até o mar.</em></h2><p>Piscina, churrasqueira e três acomodações num pátio grande em Imbé.</p></div>
     <div class="fr" id="fr2"><span class="tag">Barra a 700 m</span><h2>Os botos pescam <em>junto com a gente.</em></h2><p>Na Barra de Imbé, o boto avisa a hora de jogar a tarrafa.</p></div>
-    <div class="desce" id="desce">ROLE<span></span></div>
+    <button class="hseta" id="hAnt" aria-label="Quadro anterior"><i class="g g-esq" aria-hidden="true"></i></button>
+    <button class="hseta" id="hProx" aria-label="Próximo quadro"><i class="g g-dir" aria-hidden="true"></i></button>
+    <a class="hbtn" id="hbtn" href="#casa">Veja os quartos <span class="seta"><i class="g g-bai" aria-hidden="true"></i></span></a>
+    <div class="pontos" id="pontos"><button aria-label="Quadro 1: Sol &amp; Lua" aria-current="true"><i></i></button><button aria-label="Quadro 2: do portão até o mar"><i></i></button><button aria-label="Quadro 3: Barra a 700 m"><i></i></button></div>
+    <p class="sr" id="hVivo" aria-live="polite"></p>
   </div>
 </header>
 
@@ -508,6 +537,14 @@ dialog::backdrop{background:rgba(6,10,30,.94)}
       <li><svg viewBox="0 0 24 24"><path d="M6 3v8a3 3 0 0 0 6 0V3M9 3v18M17 3c-2 2-2 6 0 8v10"/></svg>Cozinha completa</li>
       <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg>TV</li>
     </ul>
+    <div class="reserve rv">
+      <div class="rtx"><b>Reserve agora no Airbnb</b><span>Escolha a acomodação: calendário, preço e pagamento ficam no Airbnb.</span></div>
+      <div class="rbt">
+        <a class="btn airbnb" href="https://www.airbnb.com.br/rooms/1012271572471758788" target="_blank" rel="noopener" data-ev="lua-casa"><svg class="ab" aria-hidden="true"><use href="#ab"/></svg>Lua <span class="seta ext"><i class="g g-ext" aria-hidden="true"></i></span></a>
+        <a class="btn airbnb" href="https://www.airbnb.com.br/rooms/829573814800444361" target="_blank" rel="noopener" data-ev="sol-casa"><svg class="ab" aria-hidden="true"><use href="#ab"/></svg>Sol <span class="seta ext"><i class="g g-ext" aria-hidden="true"></i></span></a>
+        <a class="btn airbnb" href="https://www.airbnb.com.br/rooms/1012276714379816410" target="_blank" rel="noopener" data-ev="kitnet-casa"><svg class="ab" aria-hidden="true"><use href="#ab"/></svg>Kitnet <span class="seta ext"><i class="g g-ext" aria-hidden="true"></i></span></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -807,7 +844,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&gav.classList.contains('on')
 addEventListener('resize',()=>{if(innerWidth>1180&&gav.classList.contains('on'))menu(false)});
 
 /* ---------- HERO ---------- */
-const palco=$('#palco'),hero=$('#hero'),ceu=$('#ceu'),bri=$('#brilho'),lua=$('#lua'),tit=$('#titulo'),fr1=$('#fr1'),fr2=$('#fr2'),desce=$('#desce');
+const palco=$('#palco'),hero=$('#hero'),ceu=$('#ceu'),bri=$('#brilho'),lua=$('#lua'),tit=$('#titulo'),fr1=$('#fr1'),fr2=$('#fr2');
 const cvM=$('#mar'),cm=cvM.getContext('2d'),cvE=$('#estrelas'),ce=cvE.getContext('2d');
 let W=0,H=0,DPR=1,mob=false,EST=[];
 // céu: dia -> tarde -> pôr do sol -> noite lilás (topo, meio, horizonte)
@@ -1024,7 +1061,7 @@ function desenhaPraia(t,M,borda,hy,sy,noite,s){
 
 function quadro(now){
   const t=now/1000;
-  const r=hero.getBoundingClientRect(),s=cl(0,1,-r.top/(r.height-H||1));
+  const r=hero.getBoundingClientRect();hS+=(QS[hI]-hS)*(calmo?1:.045);if(Math.abs(QS[hI]-hS)<.0005)hS=QS[hI];const s=hS;
   if(r.bottom>0){
   const C=chave(CEU,s);ceu.style.background=`linear-gradient(${rgb(C[0])},${rgb(C[1])} 52%,${rgb(C[2])} 62%,${rgb(C[2])})`;
   mxs+=(mxp-mxs)*.05;
@@ -1068,7 +1105,6 @@ function quadro(now){
   const f1=cl(0,1,(s-.17)/.08)*(1-cl(0,1,(s-.4)/.08)),f2=cl(0,1,(s-.52)/.08)*(1-cl(0,1,(s-.86)/.08));
   fr1.style.opacity=f1;fr1.style.transform=`translate(-50%,${(1-cl(0,1,(s-.17)/.08))*30}px)`;
   fr2.style.opacity=f2;fr2.style.transform=`translate(-50%,${(1-cl(0,1,(s-.52)/.08))*30}px)`;
-  desce.style.opacity=.85*cl(0,1,(t-1.6)/.8)*(1-cl(0,1,s/.08));
   desenhaPraia(t,M,borda,hy,sy,noite,s);
   }
   const fimHero=hero.offsetHeight-90;
@@ -1076,6 +1112,20 @@ function quadro(now){
   const rr=rs.getBoundingClientRect();if(rr.top<H&&rr.bottom>0){const q=cl(0,1,(H-rr.top)/(rr.height+H*.35));ceuFim(t,q);const K=chave(FIM,q);rs.style.background=`linear-gradient(${rgb(K[0])},${rgb(K[1])} 58%,${rgb(K[2])})`;luaf.style.opacity=1-cl(0,1,(q-.25)/.3);luaf.style.transform=`translateY(${q*160}px)`;solf.style.opacity=cl(0,1,(q-.35)/.3);solf.style.transform=`translateY(${(1-q)*30}vmax)`}
   requestAnimationFrame(quadro);
 }
+/* carrossel do topo: setas trocam o quadro, a rolagem desce direto pras fotos */
+const QS=[0,.3,.76],QV=['Sol & Lua, apartamentos em Imbé','4 min a pé. Do portão até o mar.','Barra a 700 m. Os botos pescam junto com a gente.'];
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let hI=0,hS=0;const hA=$('#hAnt'),hP=$('#hProx'),hB=$('#hbtn'),hPt=$('#pontos'),hV=$('#hVivo');
+function vai(i){i=(i+QS.length)%QS.length;if(i===hI)return;hI=i;hP.classList.remove('chama');
+  [...hPt.children].forEach((b,k)=>b.setAttribute('aria-current',k===i));hV.textContent=`Quadro ${i+1} de 3: ${QV[i]}`}
+hA.onclick=()=>vai(hI-1);hP.onclick=()=>vai(hI+1);
+[...hPt.children].forEach((b,k)=>b.onclick=()=>vai(k));
+palco.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){vai(hI+1);e.preventDefault()}else if(e.key==='ArrowLeft'){vai(hI-1);e.preventDefault()}});
+{let x0=null,y0=0;palco.addEventListener('touchstart',e=>{if(e.target.closest('a,button'))return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+ palco.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)vai(hI+(dx<0?1:-1))},{passive:true})}
+setTimeout(()=>{hB.classList.add('on');hA.classList.add('on');hP.classList.add('on');hPt.classList.add('on')},calmo?0:2300);
+setTimeout(()=>{if(hI===0)hP.classList.add('chama')},calmo?0:4200);
+hB.addEventListener('click',e=>{e.preventDefault();const c=$('#casa');c.scrollIntoView({behavior:calmo?'auto':'smooth'});history.replaceState(null,'','#casa')});
 const tr=$('#trilho'),barra=$('#barra'),pn=$('#pn'),tA=$('#tAnt'),tP=$('#tProx');
 function progresso(){const max=tr.scrollWidth-tr.clientWidth,pp=max>0?tr.scrollLeft/max:0,n=tr.children.length;barra.style.width=(8+pp*92)+'%';pn.textContent=String(Math.min(n,1+Math.round(pp*(n-1)))).padStart(2,'0');tA.disabled=tr.scrollLeft<4;tP.disabled=tr.scrollLeft>max-4}
 function passo(d){const c=tr.children[0];tr.scrollBy({left:d*(c.offsetWidth+24),behavior:'smooth'})}
