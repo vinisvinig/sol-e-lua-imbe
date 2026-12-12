@@ -1164,7 +1164,7 @@ $('#lista').addEventListener('mouseleave',()=>realca(escolhido));
 /* galeria */
 const FOTOS=[['piscina-flores','Piscina com hortênsias'],['fachada','O pátio e os apartamentos'],['churrasqueira','Churrasqueira'],['varanda','Sacada dos apartamentos'],['palmeiras','Palmeiras ao lado da piscina'],['piscina-patio','Piscina e gramado vistos de cima'],['predio','Os apartamentos Lua e Sol'],['escada-piscina','Escada para os apartamentos'],['piscina-cima','A piscina'],['lua-sala','Sala do Apartamento Lua'],['lua-quarto','Quarto: casal + solteiro'],['vista-sacada','Vista da sacada'],['cozinha','Cozinha'],['kitnet','Kitnet'],['kitnet-janela','Janela da Kitnet e o jardim']];
 const dlg=$('#galeria'),gi=$('#galImg'),gl=$('#galL');let gIdx=0;
-function mostra(i){gIdx=(i+FOTOS.length)%FOTOS.length;gi.src='assets/'+FOTOS[gIdx][0]+'.webp';gi.alt=FOTOS[gIdx][1];gl.textContent=FOTOS[gIdx][1]+'  —  '+(gIdx+1)+'/'+FOTOS.length}
+function mostra(i){gIdx=(i+FOTOS.length)%FOTOS.length;gi.src='assets/'+FOTOS[gIdx][0]+'.webp';gi.alt=FOTOS[gIdx][1];gl.textContent=FOTOS[gIdx][1]+'  •  '+(gIdx+1)+'/'+FOTOS.length}
 $$('#mosaico button').forEach(b=>b.onclick=()=>{mostra(+b.dataset.g);dlg.showModal()});
 $('#galX').onclick=()=>dlg.close();$('#galA').onclick=()=>mostra(gIdx-1);$('#galP').onclick=()=>mostra(gIdx+1);
 dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.classList.contains('gal'))dlg.close()});
